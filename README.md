@@ -353,11 +353,6 @@ This project collection is licensed under the MIT License - see LICENSE file for
 ### Issues & Questions
 For issues with specific projects, please open an issue in the relevant project directory or contact the development team.
 
-## 👨‍💻 Project Maintainers
-
-- Development Team
-- Contributors welcome!
-
 ---
 
 **Last Updated:** May 6, 2026
