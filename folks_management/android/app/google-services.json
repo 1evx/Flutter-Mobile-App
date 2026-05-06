@@ -1,0 +1,155 @@
+{
+  "project_info": {
+    "project_number": "670649418924",
+    "firebase_url": "https://mae-backend-27030-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "mae-backend-27030",
+    "storage_bucket": "mae-backend-27030.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670649418924:android:1d48b427f7426340260b09",
+        "android_client_info": {
+          "package_name": "com.example.folks_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-sRSw-e4k3V5LYPcPZiJn_qmFzXZlyFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "670649418924-i9qq71k51kdk71igtkkb5m2e7kbo4r4t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.folksApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670649418924:android:ec9147fc2fc77888260b09",
+        "android_client_info": {
+          "package_name": "com.example.folks_management"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-sRSw-e4k3V5LYPcPZiJn_qmFzXZlyFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "670649418924-i9qq71k51kdk71igtkkb5m2e7kbo4r4t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.folksApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670649418924:android:f6626f8ac1db61e1260b09",
+        "android_client_info": {
+          "package_name": "com.example.sample_firebase_auth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-sRSw-e4k3V5LYPcPZiJn_qmFzXZlyFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "670649418924-i9qq71k51kdk71igtkkb5m2e7kbo4r4t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.folksApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670649418924:android:39f67de1a5bf8bbf260b09",
+        "android_client_info": {
+          "package_name": "com.example.sample_firebase_crud"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-sRSw-e4k3V5LYPcPZiJn_qmFzXZlyFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670649418924-tlqbnfn6m58t936sa0fgsrmo0sk42dca.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "670649418924-i9qq71k51kdk71igtkkb5m2e7kbo4r4t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.folksApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+
+class ReviewMapLocations extends StatefulWidget {
+  const ReviewMapLocations({super.key});
+
+static const String route = '/review_map_locations';
+
+@override
+  State<StatefulWidget> createState() => _ReviewMapLocationsState();
+  
+
+}
+
+class _ReviewMapLocationsState extends State<ReviewMapLocations>{
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
+  }
+}
